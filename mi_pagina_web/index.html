@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Mi primera página web</title>
+    <style>
+        :root { --bg:#fff; --text:#222; --muted:#666; --accent:#0b69ff; }
+        body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial; margin:2rem auto; max-width:900px; padding:0 1rem; color:var(--text); background:var(--bg); line-height:1.5;}
+        header h1{margin:.2rem 0 1rem; font-size:1.8rem;}
+        main p{margin:.6rem 0;}
+        figure{margin:1rem 0;}
+        img{display:block; max-width:100%; height:auto; border-radius:6px;}
+        footer{margin-top:2rem; font-size:.9rem; color:var(--muted);}
+        .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Bienvenidos a mi primera página</h1>
+    </header>
+
+    <main>
+        <p>Muestro una imagen y mi nombre y seccion, MA1D.</p>
+
+        <figure> 
+
+            <img src="css/js/img/bugatti.jpeg" alt=""><figcaption>Este es un bugatti modelo chiron
+            </figcaption>
+            <img src="css/js/img/evo lancer.jpeg" alt="Paisaje de ejemplo con montañas y cielo" width="250" loading="lazy">
+            <figcaption>Este es un mitsubishi evo lancer</figcaption>
+            <img src="css/js/img/shelby.jpeg" alt=""><figcaption>Este es un mustang shelby</figcaption>
+        </figure>
+
+        <p>Autor: <span id="autor">[Dennis Josue Araujo]</span></p>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year" aria-hidden="true"></span> El catalogo de autos</p>
+    </footer>
+
+    <script>
+        // Rellenar año actual
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
